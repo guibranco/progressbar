@@ -32,9 +32,9 @@ jinja2==3.1.6 \
     --hash=sha256:0137fb05990d35f1275a587e9aee6d56da821fc83491a0fb838183be43f66d6d \
     --hash=sha256:85ece4451f492d0c13c5dd7c13a64681a86afae63a5f347908daf103ce6d2f67
     # via flask
-jsonpath-ng==1.16.0 \
-    --hash=sha256:a81066736e00d47d0c2b5c510d12b78d09b40fd1ec954e7beff1954a55606099 \
-    --hash=sha256:c5e28ddd70ebcaeba9af3c2b880933fbfeb108b5e68c9edb84e1b57803091218
+jsonpath-ng==1.17.0 \
+    --hash=sha256:5a44c1d0a02d3f83228256a4a87fcab017f843bf3e0c091a5bb0054fa89431db \
+    --hash=sha256:779a24f77c1dce34ed24027afc24f27438e34b931ef40f85b768ea071ced24e9
     # via -r requirements.in
 markupsafe==3.0.4 \
     --hash=sha256:007e1ffd9bf65bb6ee96df7b258fc632a4868dd5566037986c64781f35a36e98 \
